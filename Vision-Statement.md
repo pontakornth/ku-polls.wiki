@@ -5,7 +5,7 @@ The most common poll/survey questions are multiple choice, where the poll taker 
 
 There are applications for this on the Internet, such as Google Forms, SurveyMonkey and Airtable, but they all have limitations or unwanted features.
 
-Google Form does allow user to view and edit their response. However, unless the form is tired to their Google account, user needs to remember the link. The other limitation is there is no way to automatically open and close the form on specified times.
+Google Form does allow user to view and edit their response. However, unless the form is tied to their Google account, user needs to remember the link. The other limitation is there is no way to automatically open and close the form on specified times.
 
 SurveyMonkey is a freemium service. It limits numbers of surveys and questions.
 
