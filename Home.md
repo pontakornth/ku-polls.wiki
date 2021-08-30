@@ -1,4 +1,7 @@
 # KU Polls Documentation
-- [Home](../../)
+- [Home](../)
 - [[Vision Statement]]
 - [[Requirements]]
+
+## Iterations Plan
+- [[Iteration 1]]
